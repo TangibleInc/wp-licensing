@@ -2,6 +2,20 @@
 
 Written 21 December 2026. Not yet agreed with Titus.
 
+## As built (23 December)
+
+The first version follows this design except in these places:
+
+- **The key has its own option** (choice 4), copied once from the old settings, which stay as they were so that going back to an older plugin version still works. It can be encrypted later without touching anything else. `install_id` is carried over.
+- **The `{prefix}_license_key` fallback is left out.** LDX Pro 3.0 ignores its old key on purpose, and no other plugin uses this package yet.
+- **A key tangible.one turns down isn't saved,** so a typing mistake can't replace a working one.
+- **The saved key is never sent back to the browser,** only its last four characters.
+- **No daily job.** The license is checked with WordPress's own update check, at most once a day.
+
+Open question 1 is answered: against staging, API v1 activated a site, offered an update and delivered the download. Two things its docs don't say: an update check activates a site that was never activated, and a site that was deactivated stays so.
+
+Open question 4: the answer has the version, date and changelog, but no description, banner or icons. "View details" takes the description from the plugin's header.
+
 ## Who decides what
 
 **tangible.one decides whether a site is licensed.** It gives out a download link only when the license is valid, covers the product, and is activated for the site. The package never enforces anything: it asks, remembers the last answer to show it, and passes updates to WordPress. A customer who edits the package gains nothing, because the download still needs the server's yes.
