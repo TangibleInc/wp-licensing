@@ -6,7 +6,7 @@
 
 Only for plugins that tangible.one serves. A plugin on wordpress.org must never include it: the directory forbids plugins that take updates from elsewhere, and Plugin Check rejects them.
 
-This repo is private for now. No license keys or customer data go in it; tests use made-up ones.
+This repo is public. No license keys or customer data go in it; tests use made-up ones.
 
 ## What a plugin writes
 
